@@ -1,0 +1,34 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="min-h-screen flex items-center justify-center bg-gradient-to-r from-blue-500 via-purple-500 to-green-400 p-4">
+    <form class="w-full max-w-sm bg-white/70 backdrop-blur rounded-2xl p-6 shadow-lg">
+        <div class="space-y-3">
+            <input id="i1" type="number" placeholder="Ədəd" class="w-full px-4 py-2 rounded-lg border focus:outline-none" />
+        </div>
+        <button onclick="hesabla()" type="button" class="mt-4 w-full py-2 rounded-xl font-semibold shadow">Hesabla</button>
+        
+        <div class="mt-4 space-y-2 text-center">
+            <p id="res" class="text-sm"></p>
+        </div>
+    </form>
+    <script>
+        let i1 = document.getElementById('i1')
+        let res = document.getElementById('res')
+        
+        function hesabla() {
+            let kvadrat = i1.value * i1.value
+            let kub = i1.value * i1.value * i1.value
+
+            res.innerHTML = 'Kvadrat: ' + kvadrat + ' | Kub: ' + kub
+        }
+    </script>
+</body>
+
+</html>
